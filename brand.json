@@ -1,0 +1,96 @@
+{
+  "schema": "aggregator-gg.brand-manifest.v1",
+  "name": "Aggregator.gg",
+  "website": "https://aggregator.gg",
+  "brand_page": "https://aggregator.gg/brand",
+  "repository": "https://github.com/aggregator-gg/brand-assets",
+  "zip_download": "https://aggregator.gg/brand/aggregator-brand-kit.zip",
+  "cabinet_pr_guides_url": "https://app.aggregator.gg/pr-guides",
+  "boilerplate": {
+    "short": "Aggregator.gg is an AI-first iGaming game aggregation platform connecting casino operators, platforms, and game studios through a single API with transparent pay-per-spin pricing.",
+    "standard": "Aggregator.gg is an AI-first B2B iGaming aggregation platform built for casino operators, multi-brand platforms, and game studios. Through a single integration and canonical API, partners access live game catalogs, transparent pay-per-spin pricing, and automated integration workflows without legacy GGR revenue share overhead."
+  },
+  "colors": {
+    "brand_green": "#00DD59",
+    "brand_green_hover": "#00C84F",
+    "on_brand_green": "#1A2332",
+    "dark_background": "#08090A",
+    "dark_surface": "#0E0F11",
+    "dark_border": "#23252A",
+    "text_primary_dark": "#F7F8F8",
+    "text_secondary_dark": "#8A8F98"
+  },
+  "typography": {
+    "sans": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "socials": {
+    "x": {
+      "label": "X (Twitter)",
+      "handle": "@aggregator_gg",
+      "url": "https://x.com/aggregator_gg"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "handle": "Aggregator.gg",
+      "url": "https://www.linkedin.com/company/aggregator-gg/"
+    },
+    "telegram": {
+      "label": "Telegram (Changelog & News)",
+      "handle": "@agg_changelog",
+      "url": "https://t.me/agg_changelog"
+    },
+    "youtube": {
+      "label": "YouTube",
+      "handle": "@aggregator_gg",
+      "url": "https://www.youtube.com/@aggregator_gg"
+    },
+    "github": {
+      "label": "GitHub",
+      "handle": "aggregator-gg",
+      "url": "https://github.com/aggregator-gg"
+    }
+  },
+  "assets": {
+    "mark": {
+      "svg": {
+        "green": "mark/svg/aggregator-mark-green.svg",
+        "white": "mark/svg/aggregator-mark-white.svg",
+        "black": "mark/svg/aggregator-mark-black.svg"
+      },
+      "png": {
+        "green_1024": "mark/png/aggregator-mark-green-1024.png",
+        "green_2048": "mark/png/aggregator-mark-green-2048.png",
+        "white_1024": "mark/png/aggregator-mark-white-1024.png",
+        "white_2048": "mark/png/aggregator-mark-white-2048.png",
+        "black_1024": "mark/png/aggregator-mark-black-1024.png",
+        "black_2048": "mark/png/aggregator-mark-black-2048.png"
+      }
+    },
+    "wordmark": {
+      "svg": {
+        "white": "wordmark/svg/aggregator-wordmark-white.svg",
+        "black": "wordmark/svg/aggregator-wordmark-black.svg",
+        "green": "wordmark/svg/aggregator-wordmark-green.svg"
+      },
+      "png": {
+        "white_4096w": "wordmark/png/aggregator-wordmark-white-4096w.png",
+        "black_4096w": "wordmark/png/aggregator-wordmark-black-4096w.png",
+        "green_4096w": "wordmark/png/aggregator-wordmark-green-4096w.png"
+      }
+    },
+    "social": {
+      "site_og_1200x630": "social/site-social-card-1200x630.png",
+      "devhub_og_1200x630": "social/devhub-og-1200x630.png",
+      "x_avatar_1000": "social/x-avatar-1000.png",
+      "x_header_1500x500": "social/x-header-1500x500.png"
+    }
+  },
+  "rules": [
+    "Write the brand name as Aggregator.gg (capital A, lowercase .gg).",
+    "Use the 4-diamond mark standalone without any legacy dark-navy square tile.",
+    "Never re-typeset the AGGREGATOR.GG wordmark; always use the provided vector or PNG artwork.",
+    "Do not recolor third-party partner logos into Aggregator.gg green.",
+    "Confirm live status with both teams before publishing a 'Live' or 'Available now' co-announcement."
+  ]
+}
